@@ -1,0 +1,131 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Card utama */
+#profil-card {
+  background: #FFF8DC;
+  width: 340px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  text-align: center;
+}
+#profil-card::before {
+  content: "";
+  display: block;
+  background: linear-gradient(180deg, #75757d, #444);
+  height: 90px;
+}
+.profile-image-container {
+  margin-top: -60px;
+}
+.profile-image-container img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 3px #2e2e2e;
+}
+.profile-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #221111;
+}
+
+.profile-header .role {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+}
+
+.profile-header .location {
+  font-size: 13px;
+  color: #090808;
+  margin-bottom: 15px;
+}
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #222;
+  border-bottom: 2px solid #2b0303;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+.profil-bio p {
+  font-size: 14px;
+  color: #444;
+  padding: 0 20px;
+  margin-bottom: 15px;
+}
+.skils-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+.skils-list li {
+  background: #e1306c;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #333;
+}
+.content-info {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+.button-group {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px 0 25px;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 10px;
+  width: 200px;
+  height: 40px;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background: #e1306c;
+}
+
+.btn-secondary {
+  background: #333;
+}
